@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Puppy Lovers Page - A beautiful gallery of adorable puppies for all dog lovers." />
+    <title>Puppy Lovers Page</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+        <h1 class="site-title">Puppy lovers page</h1>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main class="main-content">
+
+        <!-- Banner -->
+        <section class="banner-section">
+            <img src="images/banner-puppies.jpg" alt="Three puppies sitting in a wicker basket" class="banner-img" />
+        </section>
+
+        <!-- Top Gallery Section (3 items) -->
+        <section class="gallery-top-section">
+
+            <!-- "More Puppies" label — visible only on mobile, beside the 3 images -->
+            <div class="mobile-label" aria-hidden="true">
+                <span>More Puppies</span>
+            </div>
+
+            <!-- Grid of 3 items: 2 real puppies + 1 placeholder -->
+            <div class="gallery-top-grid">
+
+                <div class="gallery-item">
+                    <img src="images/puppy-1.jpg" alt="Cute white fluffy puppy" class="gallery-img" />
+                </div>
+
+                <!-- Placeholder — hidden on mobile -->
+                <div class="gallery-item puppy-missing" id="puppy-missing-box">
+                    <p>Puppy missing here!!</p>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/puppy-2.jpg" alt="Small black and white puppy" class="gallery-img" />
+                </div>
+
+            </div>
+        </section>
+
+        <!-- "More Puppies" heading — visible on desktop & tablet, hidden on mobile -->
+        <section class="more-puppies-heading">
+            <h2>More Puppies</h2>
+        </section>
+
+        <!-- Bottom Gallery Section (2 items) -->
+        <section class="gallery-bottom-section">
+
+            <div class="gallery-item">
+                <img src="images/puppy-3.jpg" alt="Chocolate Labrador puppy being held" class="gallery-img" />
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/puppy-4.jpg" alt="Fluffy white dog resting on a floor" class="gallery-img" />
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+        <p><strong>Developed by: Sunan Ali</strong></p>
+    </footer>
+
+</body>
+
+</html>
